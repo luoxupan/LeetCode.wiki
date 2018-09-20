@@ -40,3 +40,22 @@ public:
     }
 };
 ```
+**优化解法~**
+```c++
+class Solution {
+public:
+    int numJewelsInStones(string J, string S) {
+        int ret = 0;
+        map<char,int> strmap;
+        for (auto i : J) {
+            strmap[i] = 1;
+        }
+        for (auto i : S) {
+            if (strmap.find(i) != strmap.end()) {
+                ret++;
+            }
+        }
+        return ret;
+    }
+};
+```
