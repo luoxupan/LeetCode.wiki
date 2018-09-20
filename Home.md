@@ -59,3 +59,37 @@ public:
     }
 };
 ```
+
+## To Lower Case
+> 题目描述
+
+Implement function ToLowerCase() that has a string parameter str, and returns the same string in lowercase.
+
+**Example 1:**
+
+**Input:** "Hello"
+
+**Output:** "hello"
+
+**Example 2:**
+
+**Input:** "here"
+
+**Output:** "here"
+
+```c++
+class Solution {
+public:
+    string toLowerCase(string str) {
+        string lowerstr = "";
+        for (auto c : str) {
+            if (isupper(c) != 0) {
+                lowerstr += tolower(c);
+            } else {
+                lowerstr += c;
+            }
+        }
+        return lowerstr;
+    }
+};
+```
